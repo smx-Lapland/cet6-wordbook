@@ -1,0 +1,5 @@
+/build/
+六级背词进度.txt
+*.bak
+*.log
+*.tmp
